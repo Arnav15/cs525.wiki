@@ -10,3 +10,7 @@
 ## Proof-of-Stake
 
 * Understanding Serenity, Part 2: Casper: [link](https://blog.ethereum.org/2015/12/28/understanding-serenity-part-2-casper/)
+
+## Sharding
+
+* What are Ethereum nodes and sharding? [link](https://blockgeeks.com/guides/what-are-ethereum-nodes-and-sharding/)
