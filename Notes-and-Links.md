@@ -6,3 +6,7 @@
 
 * Separating proposing and confirmation of collations, Ethresearch: [link](https://ethresear.ch/t/separating-proposing-and-confirmation-of-collations/1000)
 * Fork-free sharding, Ethresearch: [link](https://ethresear.ch/t/fork-free-sharding/1058)
+
+## Proof-of-Stake
+
+* Understanding Serenity, Part 2: Casper: [link](https://blog.ethereum.org/2015/12/28/understanding-serenity-part-2-casper/)
