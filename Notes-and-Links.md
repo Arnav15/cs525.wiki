@@ -6,6 +6,7 @@
 
 * Separating proposing and confirmation of collations, Ethresearch: [link](https://ethresear.ch/t/separating-proposing-and-confirmation-of-collations/1000)
 * Fork-free sharding, Ethresearch: [link](https://ethresear.ch/t/fork-free-sharding/1058)
+* The mystery behind block time, Medium post: [link](https://medium.facilelogin.com/the-mystery-behind-block-time-63351e35603a)
 
 ## Proof-of-Stake
 
